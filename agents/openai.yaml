@@ -1,0 +1,4 @@
+interface:
+  display_name: "Karen's Shop 寫作"
+  short_description: "撰寫凱綸指甲莊園官網與美甲文章"
+  default_prompt: "使用 $karen-skill-karensshop-writer 撰寫一篇 Karen's 指甲莊園風格的美甲或服務文章。"
